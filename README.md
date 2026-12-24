@@ -3,47 +3,74 @@
 **Computer Science @ Guangdong University of Technology**  
 Java Backend · AI Agent Engineering
 
-I enjoy building practical software systems, connecting reliable business logic with useful AI capabilities.
-
 <p>
   <a href="https://github.com/tandpfun/skill-icons">
     <img src="https://skillicons.dev/icons?i=java,spring,mysql,redis,python,vue,react,docker,git&amp;theme=light&amp;perline=9" alt="Java, Spring, MySQL, Redis, Python, Vue, React, Docker and Git" />
   </a>
 </p>
 
-## Projects
+## Selected projects
 
-### RehaMind — AI-powered rehabilitation assistant
+### RehaMind · Sports rehabilitation
 
-*Huawei ICT Competition · Team project · Private repository*
+*Huawei ICT Competition · Team project · Synthetic demo data*
 
-A multimodal AI application supporting sports-injury screening, rehabilitation tracking, and return-to-sport assessment in a competition demo.
+RehaMind turns an injury description into a structured record and tracks recovery through follow-ups. The demo below holds the pain score constant and changes one variable — whether movement felt easier or harder after training.
 
-- **Agent workflow:** Multi-turn clarification, structured outputs, and controlled MCP tool calls.
-- **Retrieval:** ChromaDB knowledge retrieval with evidence references and handling for insufficient evidence.
-- **Engineering:** Python AI gateway, Nexent workflows, Spring Boot business rules, and React interface.
+![RehaMind follow-up comparison with a mobile training preview](https://raw.githubusercontent.com/GavinLau14/GavinLau14/main/assets/rehamind-follow-up.png)
 
-`Python` `Nexent` `MCP` `RAG` `ChromaDB` `Spring Boot` `React`
+<details>
+<summary>Architecture · How the agent and the rules engine work together</summary>
 
-### ProcureGuard — Intelligent procurement reconciliation
+```mermaid
+flowchart TD
+    UI[React app] --> API[Spring Boot]
+    API --> AI[Python gateway and Nexent]
+    AI -->|Candidate facts| API
+    AI -->|Retrieve evidence| DB[(ChromaDB)]
+    API --> Rules[Triage rules]
+    Rules --> Store[(MySQL)]
+    API -->|Approved plans| Store
+```
 
-*Java backend project · Private repository*
+Nexent extracts candidate facts and their sources. Spring Boot applies the triage rules and checks permissions. The MCP tool can only read the assessment tied to the current message and case. A designated reviewer must approve a plan before it takes effect.
 
-A workflow system that reconciles purchase orders with goods receipts, detects discrepancies, and supports human review and traceable resolution.
+</details>
 
-- **Business logic:** CSV ingestion, reconciliation rules, exception lifecycle, and audit history.
-- **Backend:** Spring Boot, MyBatis, MySQL, transaction boundaries, and data validation.
-- **Security & AI:** JWT-based access control, Redis caching, and AI-assisted explanations.
+### ProcureGuard · Procurement reconciliation
 
-`Java` `Spring Boot` `MyBatis` `MySQL` `Redis` `Vue`
+*Java backend · Demo orders and receipts*
 
-Both are development or competition projects, not production deployment claims. Source repositories remain private.
+ProcureGuard matches purchase orders against deliveries across multiple shipments. In the example below, one order is ten units short, another has two extra units, and a receipt has no matching order.
+
+![ProcureGuard comparing ordered and received quantities for seven demo rows](https://raw.githubusercontent.com/GavinLau14/GavinLau14/main/assets/procureguard-results.png)
+
+<details>
+<summary>Architecture · How imports, reconciliation and review work</summary>
+
+```mermaid
+flowchart TD
+    UI[Vue workbench] --> API[Spring Boot]
+    API --> CSV[CSV validation]
+    CSV --> Write[Transactional import]
+    Write --> DB[(MySQL)]
+    API --> Rules[Reconciliation rules]
+    Rules --> DB
+    API --> Review[Review and audit history]
+    Review --> DB
+    API -.-> Explain[Optional AI explanation]
+    Explain -.-> Cache[(Redis cache)]
+```
+
+The service parses CSV files before opening a write transaction. It skips identical records and flags conflicting data for the same business key. MyBatis writes each batch and its revision together. Reviewers resolve discrepancies, and the system records their decisions.
+
+</details>
 
 ## What I'm working on
 
 - **AI engineering:** agent orchestration, RAG evaluation, tool calling and observability.
 - **Backend engineering:** concurrency, transaction consistency, API design and integration testing.
-- **Engineering practice:** [Experimental lab roadmap](./docs/engineering-lab-roadmap.md).
+- **Engineering practice:** [Experimental lab roadmap](https://github.com/GavinLau14/GavinLau14/blob/main/docs/engineering-lab-roadmap.md).
 
 ## Education & recognition
 

@@ -15,9 +15,9 @@ Java Backend · AI Agent Engineering
 
 *Huawei ICT Competition · Team project · Synthetic demo data*
 
-RehaMind turns an injury description into a structured record and tracks recovery through follow-ups. The demo below holds the pain score constant and changes one variable — whether movement felt easier or harder after training.
+RehaMind helps people track recovery after a sports injury. After each session, they can review their pain score, training history and current rehabilitation stage in one place.
 
-![RehaMind follow-up comparison with a mobile training preview](https://raw.githubusercontent.com/GavinLau14/GavinLau14/main/assets/rehamind-follow-up.png)
+![RehaMind patient app showing the recovery summary after an ankle training session](https://raw.githubusercontent.com/GavinLau14/GavinLau14/main/assets/rehamind-recovery.png)
 
 <details>
 <summary>Architecture · How the agent and the rules engine work together</summary>

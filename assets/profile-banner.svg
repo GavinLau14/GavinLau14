@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">Gavin Lau — Backend and Applied AI</title>
+<desc id="desc">A midnight blue banner with a simple network diagram representing software systems and AI agents.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1220"/><stop offset="1" stop-color="#162b48"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#60a5fa"/><stop offset="1" stop-color="#34d399"/></linearGradient>
+  <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#93c5fd" stroke-opacity=".07"/></pattern>
+  <clipPath id="frame"><rect x="0" y="0" width="1200" height="300" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <rect x="745" width="455" height="300" fill="url(#grid)"/>
+  <rect x="55" y="45" width="58" height="4" rx="2" fill="url(#accent)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="55" y="79" font-size="15" font-weight="700" letter-spacing="3" fill="#91b9e7">COMPUTER SCIENCE · GDUT</text>
+    <text x="52" y="150" font-size="67" font-weight="700" fill="#f8fafc" letter-spacing="-2">Gavin Lau</text>
+    <text x="55" y="194" font-size="27" font-weight="500" fill="#93c5fd">Backend engineering &amp; applied AI</text>
+    <text x="55" y="234" font-size="18" fill="#cbd5e1">Building reliable systems and practical AI agents.</text>
+  </g>
+  <g fill="none" stroke="#60a5fa" stroke-width="1.5" opacity=".75">
+    <path d="M832 88H914L973 150H1061M832 212H914L973 150M973 150V50H1061M973 150V250H1061"/>
+    <path d="M780 150H840L914 88M840 150L914 212" stroke-dasharray="5 8" opacity=".55"/>
+  </g>
+  <g stroke="#60a5fa" stroke-width="2" fill="#132943">
+    <rect x="791" y="66" width="82" height="44" rx="8"/><rect x="791" y="190" width="82" height="44" rx="8"/>
+    <rect x="1018" y="28" width="85" height="44" rx="8"/><rect x="1018" y="128" width="85" height="44" rx="8"/><rect x="1018" y="228" width="85" height="44" rx="8"/>
+    <circle cx="973" cy="150" r="32" stroke="#34d399" fill="#16333e"/><circle cx="973" cy="150" r="7" fill="#34d399" stroke="none"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#dbeafe" text-anchor="middle">
+    <text x="832" y="93">JAVA</text><text x="832" y="217">PYTHON</text><text x="1061" y="55">API</text><text x="1061" y="155">RAG</text><text x="1061" y="255">TOOLS</text>
+  </g>
+  <path d="M0 298H1200" stroke="url(#accent)" stroke-width="4"/>
+</g></svg>

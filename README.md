@@ -11,7 +11,9 @@ Java Backend · AI Agent Engineering
 
 ## Selected projects
 
-### RehaMind · Sports rehabilitation
+[RehaMind 患者端与 Agent 设计](https://github.com/GavinLau14/RehaMind-Showcase) · [ProcureGuard 对账与并发审核](https://github.com/GavinLau14/ProcureGuard-Showcase)
+
+### [RehaMind · Sports rehabilitation](https://github.com/GavinLau14/RehaMind-Showcase)
 
 *Huawei ICT Competition · Team project · Synthetic demo data*
 
@@ -37,7 +39,7 @@ Nexent extracts candidate facts and their sources. Spring Boot applies the triag
 
 </details>
 
-### ProcureGuard · Procurement reconciliation
+### [ProcureGuard · Procurement reconciliation](https://github.com/GavinLau14/ProcureGuard-Showcase)
 
 *Java backend · Demo orders and receipts*
 
